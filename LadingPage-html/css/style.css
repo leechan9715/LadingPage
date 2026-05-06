@@ -1,0 +1,483 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    outline:none;
+}
+body{
+    color: black;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+body{
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+}
+#wrap{
+   width: 100%;
+}
+header{
+     width: 100%;
+       margin: 0 auto;
+    background-color: #ffffff;
+    border-bottom: 2px solid #2631ab;
+
+}
+header div{
+    max-width: 900px;
+    width: 100%;
+    background-color: #ffffff;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+header h1{
+    font-size: 64px;
+    font-weight: bold;
+    color: #2631ab;
+}
+header ul{
+    list-style: none;
+display: flex;
+justify-content: space-between;
+align-items: end;
+}
+header div ul li:first-child{
+    border: 1px solid silver;
+}
+header div ul li:not(:last-child){
+    margin-right: 10px;
+} 
+header div ul li a:first-child{
+    padding: 3px 2px;
+    font-weight: bold;
+}
+/* Banner */
+main #banner{
+    position: relative;
+    width: 100%;
+    background: url(/img/banner_pattern.png) repeat-x;
+    z-index: -2;
+}
+main #banner .banner_container{
+    position: relative;
+    max-width: 900px;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+}
+main #banner .banner_container figure {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    z-index: -1;
+ 
+}
+main #banner .banner_container .banner_rotatetitle{
+    position: absolute;
+    top: 0;
+    left: 0;
+transform: rotate(-10deg);
+
+} 
+main #banner .banner_container .banner_rotatetitle img{
+    position: relative;
+    top: 20px;
+
+} 
+main #banner .banner_container .banner_rotatetitle h3{
+color: #7b8083;
+font-size: 69px;
+
+
+} 
+main #banner .banner_container .banner_rotatetitle span{
+color: #7b8083;
+font-size: 88px;
+} 
+
+main #banner .banner_container .banner_titlebox{
+    padding-top: 150px;
+    text-align: center;
+    line-height: 0.9
+}
+main #banner .banner_container .banner_titlebox h2{
+    font-size: 126px;
+    color: #2630aa;
+}
+main #banner .banner_container .banner_titlebox h2:last-child{
+    font-size: 154px;
+    color: #ff6216;
+  
+}
+main #banner .banner_container .banner_titlebox h2:last-child span{
+    display: inline-block;
+    font-size: 226px;
+    transform: rotate(10deg);
+}
+
+main #banner .banner_container .banner_subtext
+{
+margin-left: 346px;
+}
+main #banner .banner_container .banner_subtext p
+{
+font-size: 24px;
+color: #7b8083;
+font-weight: 400;
+}
+main #banner .banner_container .banner_charctor{
+    display: flex;
+    justify-content: center;
+    margin-top: 52px;
+}
+
+
+
+
+/* section1 */
+main #section1 {
+    width: 100%;
+    background-color: #323385;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+     
+
+}
+main #section1 .section1_container{
+    position: relative;
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+      padding: 115px 0;
+ 
+}
+
+main #section1 .section1_container > h3{
+font-size: 64px;
+color: #ffffff;
+margin-bottom: 30px;
+
+}
+main #section1 .section1_container > h3>span:first-child{
+font-style: oblique;
+}
+main #section1 .section1_container > h3>span:last-child{
+    color: #ff0000;
+}
+main #section1 .section1_container > h3>span:last-child span{
+    display: inline-block;
+transform: rotate(10deg);
+font-size: 109px;
+font-weight: bold;
+}
+main #section1 .section1_container > p{
+    color: #ffffff;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1.6;
+     margin-bottom: 26px;
+     text-align: center;
+}
+
+
+main #section1 .section1_container > p:nth-child(3) span{
+    font-weight: bold;
+    text-decoration: underline;
+    
+}
+main #section1 .section1_item_container{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    gap: 2px;
+    margin-bottom: 39px;
+  
+}
+main #section1 .section1_item_container .section1_item_leftbox{
+    width: 33.33%;
+    background-color: white;
+    border-radius: 0 5px 5px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+main #section1 .section1_item_container .section1_item_leftbox h4{
+    color: #5350b9;
+font-size: 37px;
+}
+main #section1 .section1_item_rightbox{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 5px 0 0 5px;
+}
+
+main #section1 .section1_item_rightbox .section1_item1{
+    position: relative;
+    width: 33.33%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 0;
+}
+
+main #section1 .section1_item_rightbox .section1_item1 > img{
+position: absolute;
+left: 35px;
+top: 20px;
+}
+main #section1 .section1_item_rightbox .section1_item1 >figure img{
+    width: 69px;
+    height: 126px;
+}
+
+main #section1 .section1_item_rightbox .section1_item2{
+    position: relative;
+    width: 33.33%;
+    height: 100%;
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main #section1 .section1_item_rightbox .section1_item2 > img{
+position: absolute;
+left: 50px;
+top: 20px;
+}
+
+main #section1 .section1_container > a{
+    font-size: 41px;
+    padding: 24px 50px;
+    background-color: #ff771a;
+    border-radius: 14px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 96px;
+}
+
+
+
+
+/* section2 */
+
+
+
+
+main #section2 {
+    width: 100%;
+    background-color: #323385;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+
+}
+main #section2 .section2_container{
+    position: relative;
+      max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+      
+}
+
+main #section2 .section2_container > h3{
+font-size: 64px;
+color: #ffffff;
+margin-bottom: 30px;
+
+}
+main #section2 .section2_container > h3>span:first-child{
+font-style: oblique;
+}
+main #section2 .section2_container > h3>span:last-child{
+    color: #f77223;
+}
+main #section2 .section2_container > h3>span:last-child span{
+    display: inline-block;
+transform: rotate(10deg);
+font-size: 109px;
+font-weight: bold;
+}
+main #section2 .section2_container > p{
+    color: #ffffff;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: center;
+      margin-bottom: 26px;
+ 
+}
+
+
+main #section2 .section2_container > p span{
+    font-weight: bold;
+    text-decoration: underline;
+    
+}
+main #section2 .section2_item_container{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    gap: 2px;
+    margin-bottom: 39px;
+  
+}
+main #section2 .section2_item_container .section2_item_leftbox{
+    width: 33.33%;
+    background-color: white;
+    border-radius: 0 5px 5px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+main #section2 .section2_item_container .section2_item_leftbox h4{
+    color: #5350b9;
+font-size: 37px;
+}
+main #section2 .section2_item_rightbox{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 5px 0 0 5px;
+}
+
+main #section2 .section2_item_rightbox .section2_item1{
+    position: relative;
+    width: 33.33%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 0;
+}
+
+main #section2 .section2_item_rightbox .section2_item1 > img{
+position: absolute;
+left: 0px;
+top: 20px;
+}
+main #section2 .section2_item_rightbox .section2_item1 >figure img{
+    width: 100%;
+    height: 126px;
+}
+
+main #section2 .section2_item_rightbox .section2_item2{
+    position: relative;
+    width: 33.33%;
+    height: 100%;
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main #section2 .section2_item_rightbox .section2_item2 > img{
+position: absolute;
+left: 50px;
+top: 20px;
+}
+
+main #section2 .section2_container > a{
+    font-size: 41px;
+    padding: 24px 50px;
+    background-color: #ff771a;
+    border-radius: 14px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 96px;
+}
+/* footer */
+footer#footer1{
+    background-color: #f1f1f1;
+width: 100%;
+padding: 33px 0 84px 0;
+}
+footer#footer1 .footer_wrap{
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+}
+footer#footer1 h5{
+    font-weight: bold;
+    font-size: 24px;
+}
+footer#footer1 .footer_wrap >ul  {
+    list-style: "*";
+
+   
+}
+footer#footer1 ul>li{
+       padding-left: 20px;
+    font-size: 14px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+footer#footer1 ul > li:first-child span a{
+    font-size: 21px;
+    color: #fc781a;
+    font-weight: bold;
+}
+
+
+/* footer2 */
+footer#footer2{
+    width: 100%;
+    padding: 21px 0 71px 0;
+}
+footer#footer2 .footer_wrap{
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+footer#footer2 .footer_wrap img{
+    width: 161px;
+
+
+}
+
+footer#footer2 .right_box{
+   margin-left: 24px;
+ 
+}
+footer#footer2 .right_box h5{
+    margin-bottom: 10px;
+    font-size: 18px;
+ 
+}
+footer#footer2 .right_box ul{
+list-style: none;
+}
+footer#footer2 .right_box li{
+font-size: 16px;
+color: #717171;
+font-weight: 300;
+letter-spacing: 0;
+line-height: 1.4;
+}
+
